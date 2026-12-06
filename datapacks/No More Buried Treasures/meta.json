@@ -1,0 +1,11 @@
+{
+  "id": "cGIlpsjv",
+  "slug": "no-more-buried-treasures",
+  "category": "structure",
+  "version": "1.0.0",
+  "min_version": "1.18.2",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_scale": 0.94,
+  "icon_sha1": "8629d83ba16f02c5fc1fcad15f45926564c37a33"
+}

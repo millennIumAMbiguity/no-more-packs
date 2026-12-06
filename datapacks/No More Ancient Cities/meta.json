@@ -1,0 +1,11 @@
+{
+  "id": "xunANVYf",
+  "slug": "no-more-ancient-cities",
+  "category": "structure",
+  "version": "1.0.0",
+  "min_version": "1.19",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_scale": 1.0,
+  "icon_sha1": "013c33070430d7195253b43d813f9a57fcdbead8"
+}

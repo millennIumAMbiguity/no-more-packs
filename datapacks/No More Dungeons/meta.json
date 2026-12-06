@@ -1,0 +1,12 @@
+{
+  "id": "38Aapamc",
+  "slug": "no-more-dungeons",
+  "category": "structure",
+  "version": "1.0.0",
+  "min_version": "1.18.2",
+  "max_version": "26.3",
+  "changelog": "Support Minecraft up to 26.3.",
+  "icon_source": "icon_source.png",
+  "icon_scale": 1.06,
+  "icon_sha1": "350f7d813f3aac0a023ec80417fc908ac1ae141e"
+}

@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": {
+      "min_inclusive": 4,
+      "max_inclusive": 121
+    },
+    "description": "Removes ore diamond, ore diamond buried, ore diamond large, ore diamond medium from the world generation.",
+    "min_format": 4,
+    "max_format": 121
+  }
+}

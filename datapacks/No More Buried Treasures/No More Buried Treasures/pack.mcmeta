@@ -3,8 +3,10 @@
     "pack_format": 15,
     "supported_formats": {
       "min_inclusive": 9,
-      "max_inclusive": 48
+      "max_inclusive": 121
     },
-    "description": "Removes buried treasures from the world generation."
+    "description": "Removes buried treasures from the world generation.",
+    "min_format": 9,
+    "max_format": 121
   }
 }

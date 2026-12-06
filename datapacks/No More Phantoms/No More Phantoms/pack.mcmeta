@@ -3,15 +3,22 @@
     "pack_format": 15,
     "supported_formats": {
       "min_inclusive": 9,
-      "max_inclusive": 71
+      "max_inclusive": 121
     },
-    "description": "Enforces the doInsomnia as false, preventing the phantom from spawning."
+    "description": "Enforces the doInsomnia as false, preventing the phantom from spawning.",
+    "min_format": 9,
+    "max_format": 121
   },
   "overlays": {
     "entries": [
       {
-        "formats": [48, 999],
-        "directory": "1.21"
+        "directory": "1.21",
+        "formats": [
+          48,
+          88
+        ],
+        "min_format": 48,
+        "max_format": 88
       }
     ]
   }

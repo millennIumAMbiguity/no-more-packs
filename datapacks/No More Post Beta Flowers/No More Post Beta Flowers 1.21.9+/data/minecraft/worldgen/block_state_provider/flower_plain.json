@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:noise_threshold",
+  "default_state": "minecraft:dandelion",
+  "high_chance": 0.33333334,
+  "high_states": [
+    "minecraft:poppy",
+    "minecraft:poppy",
+    "minecraft:poppy",
+    "minecraft:poppy"
+  ],
+  "low_states": [
+    "minecraft:poppy",
+    "minecraft:poppy",
+    "minecraft:poppy",
+    "minecraft:poppy"
+  ],
+  "noise": {
+    "base_amplitude": 0.955388882960065,
+    "base_octave": 0
+  },
+  "scale": 0.005,
+  "seed": 2345,
+  "threshold": -0.8
+}

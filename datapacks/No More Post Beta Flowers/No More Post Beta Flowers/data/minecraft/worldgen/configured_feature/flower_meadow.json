@@ -24,10 +24,31 @@
             "slow_scale": 1.0,
             "states": [
               {
+                "Name": "minecraft:tall_grass",
+                "Properties": {
+                  "half": "lower"
+                }
+              },
+              {
+                "Name": "minecraft:poppy"
+              },
+              {
+                "Name": "minecraft:poppy"
+              },
+              {
                 "Name": "minecraft:poppy"
               },
               {
                 "Name": "minecraft:dandelion"
+              },
+              {
+                "Name": "minecraft:poppy"
+              },
+              {
+                "Name": "minecraft:poppy"
+              },
+              {
+                "Name": "minecraft:grass"
               }
             ],
             "variety": [

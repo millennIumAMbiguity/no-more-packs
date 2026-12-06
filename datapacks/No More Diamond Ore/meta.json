@@ -1,0 +1,14 @@
+{
+  "id": "a92aw7s9",
+  "slug": "no-more-diamond-ore",
+  "category": "worldgen",
+  "version": "1.0.0",
+  "min_version": "1.14",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_source_url": "https://minecraft.wiki/images/Diamond_Ore_pJE20180104.png?a6471",
+  "icon_scale": 1.0,
+  "icon_sha1": "3f730ce06c86315dad7a25f185d4daa7080d3b5a",
+  "pin_max": false,
+  "pin_min": false
+}

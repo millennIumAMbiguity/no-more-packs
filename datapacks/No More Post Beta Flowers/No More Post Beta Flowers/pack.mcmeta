@@ -3,8 +3,19 @@
     "pack_format": 15,
     "supported_formats": {
       "min_inclusive": 10,
-      "max_inclusive": 48
+      "max_inclusive": 81
     },
     "description": "Removes 1.7 and 1.14 flowers from the world generation."
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "nm_26",
+        "formats": [
+          26,
+          81
+        ]
+      }
+    ]
   }
 }

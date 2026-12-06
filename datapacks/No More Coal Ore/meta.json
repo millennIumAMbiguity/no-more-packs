@@ -1,0 +1,14 @@
+{
+  "id": "jxybWVIB",
+  "slug": "no-more-coal-ore",
+  "category": "worldgen",
+  "version": "1.0.0",
+  "min_version": "1.14",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_source_url": "https://minecraft.wiki/images/Coal_Ore_JE5_BE4.png?73bee",
+  "icon_scale": 1.0,
+  "icon_sha1": "6d98e7026145b1de4d4656172619391b5f204b96",
+  "pin_max": false,
+  "pin_min": false
+}

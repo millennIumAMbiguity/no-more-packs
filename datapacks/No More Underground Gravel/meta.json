@@ -1,0 +1,12 @@
+{
+  "slug": "no-more-underground-gravel",
+  "category": "worldgen",
+  "version": "1.0.0",
+  "min_version": "1.14",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_source_url": "https://minecraft.wiki/images/Gravel_JE5_BE4.png?bb814",
+  "icon_scale": 1.0,
+  "pin_max": false,
+  "pin_min": false
+}

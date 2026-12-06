@@ -1,6 +1,12 @@
 {
   "pack": {
     "pack_format": 15,
-    "description": "Changes variant names back to their original names."
+    "supported_formats": {
+      "min_inclusive": 8,
+      "max_inclusive": 97
+    },
+    "description": "Changes variant names back to their original names.",
+    "min_format": 8,
+    "max_format": 97
   }
 }

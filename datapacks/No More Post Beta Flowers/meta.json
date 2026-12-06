@@ -1,0 +1,29 @@
+{
+  "id": "TSxsvx27",
+  "slug": "no-more-post-beta-flowers",
+  "category": "worldgen",
+  "version": "1.0.2",
+  "min_version": "1.19",
+  "max_version": "26.3",
+  "icon_sha1": "33b91100d789595995a21852097512fabc2bbe4e",
+  "derive": {
+    "replace_blocks": {
+      "minecraft:allium": "minecraft:poppy",
+      "minecraft:azure_bluet": "minecraft:poppy",
+      "minecraft:blue_orchid": "minecraft:poppy",
+      "minecraft:cornflower": "minecraft:poppy",
+      "minecraft:lily_of_the_valley": "minecraft:poppy",
+      "minecraft:orange_tulip": "minecraft:poppy",
+      "minecraft:oxeye_daisy": "minecraft:poppy",
+      "minecraft:peony": "minecraft:poppy",
+      "minecraft:pink_tulip": "minecraft:poppy",
+      "minecraft:red_tulip": "minecraft:poppy",
+      "minecraft:rose_bush": "minecraft:poppy",
+      "minecraft:sweet_berry_bush": "minecraft:poppy",
+      "minecraft:white_tulip": "minecraft:poppy",
+      "minecraft:lilac": "minecraft:dandelion",
+      "minecraft:sunflower": "minecraft:dandelion"
+    }
+  },
+  "split_at": "1.21.9"
+}

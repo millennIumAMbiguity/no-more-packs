@@ -1,9 +1,9 @@
 {
-  "feature": "minecraft:disk_grass",
+  "feature": "minecraft:kelp",
   "placement": [
     {
-		"type": "minecraft:count",
-		"count": 0
+      "type": "minecraft:count",
+      "count": 0
     }
   ]
 }

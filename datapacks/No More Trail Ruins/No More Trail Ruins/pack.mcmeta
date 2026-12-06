@@ -2,9 +2,11 @@
   "pack": {
     "pack_format": 15,
     "supported_formats": {
-      "min_inclusive": 9,
-      "max_inclusive": 48
+      "min_inclusive": 15,
+      "max_inclusive": 121
     },
-    "description": "Removes trail ruins from the world generation."
+    "description": "Removes trail ruins from the world generation.",
+    "min_format": 15,
+    "max_format": 121
   }
 }

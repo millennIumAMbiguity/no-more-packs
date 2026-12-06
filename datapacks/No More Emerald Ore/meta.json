@@ -1,0 +1,14 @@
+{
+  "id": "8Gl2vKA4",
+  "slug": "no-more-emerald-ore",
+  "category": "worldgen",
+  "version": "1.0.0",
+  "min_version": "1.14",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_source_url": "https://minecraft.wiki/images/Emerald_Ore_pJE20180104.png?cbf06",
+  "icon_scale": 1.0,
+  "icon_sha1": "bd5b09a4debba14c64935b0863557b607959d221",
+  "pin_max": false,
+  "pin_min": false
+}

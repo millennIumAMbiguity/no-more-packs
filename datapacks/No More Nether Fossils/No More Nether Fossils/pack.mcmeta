@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": {
+      "min_inclusive": 9,
+      "max_inclusive": 121
+    },
+    "description": "Removes nether fossils from the world generation.",
+    "min_format": 9,
+    "max_format": 121
+  }
+}

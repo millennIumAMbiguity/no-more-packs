@@ -1,0 +1,12 @@
+{
+  "id": "F7SSlhIx",
+  "slug": "no-more-desert-pyramid",
+  "category": "structure",
+  "version": "1.0.0",
+  "min_version": "1.18.2",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_source_url": "https://minecraft.wiki/images/Desert_Pyramid_JE2_BE2.png?462d1",
+  "icon_scale": 1.06,
+  "icon_sha1": "2d8092494838db42d8411c58bfe963d999b43851"
+}

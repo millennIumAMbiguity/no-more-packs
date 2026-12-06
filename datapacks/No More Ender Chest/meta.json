@@ -1,0 +1,10 @@
+{
+  "id": "Ul8CVtSf",
+  "slug": "no-more-ender-chest",
+  "category": "recipe",
+  "version": "1.0.1",
+  "min_version": "1.18.2",
+  "max_version": "26.3",
+  "icon_sha1": "f1aebdc21546fb948f6caba73cfb4a6560a11084",
+  "pin_max": false
+}

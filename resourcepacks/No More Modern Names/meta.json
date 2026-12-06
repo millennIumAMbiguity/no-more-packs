@@ -1,0 +1,14 @@
+{
+  "id": "cmkrgdq0",
+  "slug": "no-more-modern-names",
+  "category": "resource",
+  "version": "1.0.2",
+  "min_version": "1.18.2",
+  "max_version": "26.3",
+  "categories": [
+    "locale",
+    "tweaks",
+    "vanilla-like"
+  ],
+  "icon_sha1": "e4f44270a99a4453f4ce0b99b3c6d70d9bdf73d1"
+}

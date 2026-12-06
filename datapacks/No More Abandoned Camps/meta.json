@@ -1,0 +1,13 @@
+{
+  "id": "MJpV4nV1",
+  "slug": "no-more-abandoned-camps",
+  "category": "structure",
+  "version": "1.0.0",
+  "min_version": "26.3",
+  "max_version": "26.3",
+  "icon_source": "icon_source.png",
+  "icon_source_url": "https://minecraft.wiki/images/Abandoned_Camp.png?a6e28",
+  "icon_scale": 1.04,
+  "icon_sha1": "1fb4f7b4e81766bfc8c566f9d44dc3c9710832ef",
+  "wiki_hint": "Abandoned Camp"
+}

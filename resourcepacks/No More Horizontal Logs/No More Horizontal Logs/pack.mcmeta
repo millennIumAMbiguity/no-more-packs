@@ -1,6 +1,12 @@
 {
   "pack": {
     "pack_format": 15,
-    "description": "Always use the vertical model for logs."
+    "supported_formats": {
+      "min_inclusive": 8,
+      "max_inclusive": 97
+    },
+    "description": "Always use the vertical model for logs.",
+    "min_format": 8,
+    "max_format": 97
   }
 }

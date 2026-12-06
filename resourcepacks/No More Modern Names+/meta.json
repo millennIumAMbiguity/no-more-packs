@@ -1,0 +1,14 @@
+{
+  "id": "jhcxni9d",
+  "slug": "no-more-modern-names-plus",
+  "category": "resource",
+  "version": "1.0.2",
+  "min_version": "1.18.2",
+  "max_version": "26.3",
+  "categories": [
+    "locale",
+    "tweaks",
+    "vanilla-like"
+  ],
+  "icon_sha1": "0501bb52e49ad81f672e2e68dd309a227f9c3e74"
+}
