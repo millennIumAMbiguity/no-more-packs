@@ -1,4 +1,5 @@
 {
+  "id": "N9LWU8OO",
   "slug": "no-more-nether-fortresses",
   "category": "structure",
   "version": "1.0.0",
@@ -6,5 +7,6 @@
   "max_version": "26.3",
   "icon_source": "icon_source.png",
   "icon_scale": 1.06,
+  "icon_sha1": "451a28f81801ed89e55326a604923aa01b625e95",
   "wiki_hint": "Nether Fortress"
 }

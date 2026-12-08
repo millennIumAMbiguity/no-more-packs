@@ -1,4 +1,5 @@
 {
+  "id": "HIDHZpNx",
   "slug": "no-more-gold-ore",
   "category": "worldgen",
   "version": "1.0.0",
@@ -7,6 +8,7 @@
   "icon_source": "icon_source.png",
   "icon_source_url": "https://minecraft.wiki/images/Gold_Ore_JE7_BE4.png?9817a",
   "icon_scale": 1.0,
+  "icon_sha1": "b44582bfe9bc11588e807edb276e904b42f18cc5",
   "pin_max": false,
   "pin_min": false
 }

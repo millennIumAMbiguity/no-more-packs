@@ -1,1 +1,1 @@
-Removes ore gravel from the world generation.
+This data pack removes the gravel blobs that generate inside stone.

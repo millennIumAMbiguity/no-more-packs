@@ -5,7 +5,7 @@
       "min_inclusive": 4,
       "max_inclusive": 121
     },
-    "description": "Removes lake lava surface from the world generation.",
+    "description": "Stops lava lakes from generating on the surface.",
     "min_format": 4,
     "max_format": 121
   }

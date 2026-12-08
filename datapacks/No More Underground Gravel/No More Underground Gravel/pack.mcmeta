@@ -5,7 +5,7 @@
       "min_inclusive": 4,
       "max_inclusive": 121
     },
-    "description": "Removes ore gravel from the world generation.",
+    "description": "Stops gravel patches from generating underground.",
     "min_format": 4,
     "max_format": 121
   }

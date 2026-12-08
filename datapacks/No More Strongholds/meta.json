@@ -1,4 +1,5 @@
 {
+  "id": "8UcekgGF",
   "slug": "no-more-strongholds",
   "category": "structure",
   "version": "1.0.0",
@@ -6,5 +7,6 @@
   "max_version": "26.3",
   "icon_source": "icon_source.png",
   "icon_scale": 1.06,
+  "icon_sha1": "8c03acb2a7b08f96d831b967109166ae4b9430c5",
   "wiki_hint": "Stronghold"
 }

@@ -5,6 +5,6 @@
       "min_inclusive": 10,
       "max_inclusive": 48
     },
-    "description": "Removes Deepslate from the world generation noise settings."
+    "description": "Generates stone instead of deepslate underground."
   }
 }

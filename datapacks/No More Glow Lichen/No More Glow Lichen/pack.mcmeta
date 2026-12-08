@@ -5,7 +5,7 @@
       "min_inclusive": 9,
       "max_inclusive": 121
     },
-    "description": "Removes glow lichen from the world generation.",
+    "description": "Stops glow lichen from generating in caves.",
     "min_format": 9,
     "max_format": 121
   }

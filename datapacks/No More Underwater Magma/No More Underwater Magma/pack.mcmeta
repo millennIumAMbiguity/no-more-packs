@@ -5,7 +5,7 @@
       "min_inclusive": 9,
       "max_inclusive": 121
     },
-    "description": "Removes underwater magma from the world generation.",
+    "description": "Stops magma blocks from generating on the ocean floor.",
     "min_format": 9,
     "max_format": 121
   }

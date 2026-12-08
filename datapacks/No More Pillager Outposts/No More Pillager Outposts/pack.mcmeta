@@ -5,7 +5,7 @@
       "min_inclusive": 9,
       "max_inclusive": 121
     },
-    "description": "Removes the pillager outpost structure from the world generation.",
+    "description": "Stops pillager outposts from generating.",
     "min_format": 9,
     "max_format": 121
   }

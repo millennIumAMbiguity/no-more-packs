@@ -5,7 +5,7 @@
       "min_inclusive": 10,
       "max_inclusive": 121
     },
-    "description": "Removes ancient cities from the world generation.",
+    "description": "Stops ancient cities from generating.",
     "min_format": 10,
     "max_format": 121
   }

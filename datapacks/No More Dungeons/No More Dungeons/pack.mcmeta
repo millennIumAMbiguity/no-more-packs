@@ -5,7 +5,7 @@
       "min_inclusive": 9,
       "max_inclusive": 121
     },
-    "description": "Removes dungeons (monster room) from the world generation.",
+    "description": "Stops dungeons (monster rooms) from generating.",
     "min_format": 9,
     "max_format": 121
   }

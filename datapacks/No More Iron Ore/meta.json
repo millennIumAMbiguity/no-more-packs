@@ -1,4 +1,5 @@
 {
+  "id": "svJSWVAI",
   "slug": "no-more-iron-ore",
   "category": "worldgen",
   "version": "1.0.0",
@@ -6,5 +7,6 @@
   "max_version": "26.3",
   "icon_source": "icon_source.png",
   "icon_source_url": "https://minecraft.wiki/images/Iron_Ore_JE6_BE4.png?b1fb3",
-  "icon_scale": 1.0
+  "icon_scale": 1.0,
+  "icon_sha1": "99a2ee4b13817c966c8392a0b0b511c29d9783fa"
 }

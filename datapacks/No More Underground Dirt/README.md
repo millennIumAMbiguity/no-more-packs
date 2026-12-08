@@ -1,1 +1,1 @@
-Removes ore dirt from the world generation.
+This data pack removes the dirt blobs that generate inside stone.

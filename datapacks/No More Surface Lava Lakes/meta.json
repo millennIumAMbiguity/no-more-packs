@@ -1,4 +1,5 @@
 {
+  "id": "9hLDcrQM",
   "slug": "no-more-lake-lava-surface",
   "category": "worldgen",
   "version": "1.0.0",
@@ -7,6 +8,7 @@
   "icon_source": "icon_source.png",
   "icon_source_url": "https://minecraft.wiki/images/Surface_Lava_Lake.jpg?c57d2",
   "icon_scale": 1.08,
+  "icon_sha1": "a2df9599be3dabe6a1d5ff391a76ba07d2a9b192",
   "pin_max": false,
   "pin_min": false
 }

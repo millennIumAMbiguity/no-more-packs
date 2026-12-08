@@ -1,1 +1,1 @@
-Removes nether fossils from the world generation.
+This data pack stops Nether fossils from generating, while all other structures and terrain generate as usual.

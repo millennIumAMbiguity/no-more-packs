@@ -1,1 +1,1 @@
-Enforces the doInsomnia as false, preventing the phantom from spawning.
+This data pack turns off phantom spawning by setting the `spawn_phantoms` game rule (`doInsomnia` before 1.21.11) to false whenever the world loads. You can skip sleeping without being attacked at night.

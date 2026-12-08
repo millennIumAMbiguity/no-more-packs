@@ -5,7 +5,7 @@
       "min_inclusive": 4,
       "max_inclusive": 121
     },
-    "description": "Removes ore coal lower, ore coal upper from the world generation.",
+    "description": "Stops coal ore from generating.",
     "min_format": 4,
     "max_format": 121
   }

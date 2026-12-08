@@ -1,4 +1,5 @@
 {
+  "id": "sO4piYwb",
   "slug": "no-more-infested-stone",
   "category": "worldgen",
   "version": "1.0.0",
@@ -6,5 +7,6 @@
   "max_version": "26.3",
   "icon_source": "icon_source.png",
   "icon_source_url": "https://minecraft.wiki/images/Silverfish_JE1_BE1.png?83218",
-  "icon_scale": 0.98
+  "icon_scale": 0.98,
+  "icon_sha1": "39c7b1cc9126794f141c69216ea134a2445036db"
 }

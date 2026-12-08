@@ -1,1 +1,1 @@
-Removes chorus plants from the world generation.
+This data pack removes chorus plants from End world generation. Chorus flowers planted by players still grow.

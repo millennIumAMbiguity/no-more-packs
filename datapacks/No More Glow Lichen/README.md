@@ -1,1 +1,1 @@
-Removes glow lichen from the world generation.
+This data pack removes glow lichen from cave generation.

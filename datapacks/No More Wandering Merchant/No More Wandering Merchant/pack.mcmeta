@@ -5,7 +5,7 @@
       "min_inclusive": 9,
       "max_inclusive": 121
     },
-    "description": "Enforces the doTraderSpawning as false, preventing the wandering trader from spawning.",
+    "description": "Stops the wandering trader from spawning.",
     "min_format": 9,
     "max_format": 121
   },

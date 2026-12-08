@@ -1,9 +1,11 @@
 {
+  "id": "2Shm9gtm",
   "slug": "no-more-mineshafts",
   "category": "structure",
   "version": "1.0.0",
   "min_version": "1.18.2",
   "max_version": "26.3",
   "icon_source": "icon_source.png",
-  "icon_scale": 1.06
+  "icon_scale": 1.06,
+  "icon_sha1": "213071f0264dc47e190e6aa9d4170ceed3fafa64"
 }
