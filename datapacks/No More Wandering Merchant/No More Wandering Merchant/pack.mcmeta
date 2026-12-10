@@ -3,11 +3,11 @@
     "pack_format": 15,
     "supported_formats": {
       "min_inclusive": 9,
-      "max_inclusive": 121
+      "max_inclusive": 129
     },
     "description": "Stops the wandering trader from spawning.",
     "min_format": 9,
-    "max_format": 121
+    "max_format": 129
   },
   "overlays": {
     "entries": [

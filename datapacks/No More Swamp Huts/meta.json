@@ -2,8 +2,9 @@
   "id": "V6G7yM29",
   "slug": "no-more-swamp-huts",
   "category": "structure",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "min_version": "1.18.2",
-  "max_version": "26.3",
+  "max_version": "26.4",
+  "changelog": "Support Minecraft up to 26.4.",
   "icon_sha1": "26c18501c79ea165e0f3861a00cb2c4e417cc748"
 }

@@ -2,8 +2,9 @@
   "id": "GajGeL3m",
   "slug": "no-more-ocean-monuments",
   "category": "structure",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "min_version": "1.18.2",
-  "max_version": "26.3",
+  "max_version": "26.4",
+  "changelog": "Support Minecraft up to 26.4.",
   "icon_sha1": "8161bcbec69aa293b8a3bfef2f52d3739fb84ec0"
 }

@@ -3,10 +3,10 @@
     "pack_format": 15,
     "supported_formats": {
       "min_inclusive": 8,
-      "max_inclusive": 97
+      "max_inclusive": 104
     },
     "description": "Changes variant names back to their original names.",
     "min_format": 8,
-    "max_format": 97
+    "max_format": 104
   }
 }

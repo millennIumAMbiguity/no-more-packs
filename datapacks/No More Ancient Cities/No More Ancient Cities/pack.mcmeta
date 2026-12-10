@@ -3,10 +3,10 @@
     "pack_format": 15,
     "supported_formats": {
       "min_inclusive": 10,
-      "max_inclusive": 121
+      "max_inclusive": 129
     },
     "description": "Stops ancient cities from generating.",
     "min_format": 10,
-    "max_format": 121
+    "max_format": 129
   }
 }

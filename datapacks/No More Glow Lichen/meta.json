@@ -2,8 +2,9 @@
   "id": "6pRl7Gde",
   "slug": "no-more-glow-lichen",
   "category": "worldgen",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "min_version": "1.18.2",
-  "max_version": "26.3",
+  "max_version": "26.4",
+  "changelog": "Support Minecraft up to 26.4.",
   "icon_sha1": "545757d0f9fc83fe2ad45453393cf1b49cc9d128"
 }

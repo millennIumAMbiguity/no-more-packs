@@ -2,8 +2,9 @@
   "id": "TVwya3R9",
   "slug": "no-more-pillager-outposts",
   "category": "structure",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "min_version": "1.18.2",
-  "max_version": "26.3",
+  "max_version": "26.4",
+  "changelog": "Support Minecraft up to 26.4.",
   "icon_sha1": "3fa353d63e467077635452725684370766903361"
 }

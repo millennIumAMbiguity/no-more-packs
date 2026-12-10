@@ -2,13 +2,14 @@
   "id": "1gXbjQe7",
   "slug": "no-more-horizontal-logs",
   "category": "resource",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "min_version": "1.18.2",
-  "max_version": "26.3",
+  "max_version": "26.4",
   "categories": [
     "blocks",
     "tweaks",
     "vanilla-like"
   ],
+  "changelog": "Support Minecraft up to 26.4.",
   "icon_sha1": "5880e409535075c0bc1d47a3abef85656e3cd890"
 }
